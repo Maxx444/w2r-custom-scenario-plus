@@ -48,3 +48,7 @@ screen):
 It acts only in single player, so `affects_simulation` is false.
 
 Game build 1.0.2.2818.
+
+## Licence
+
+MIT; see [LICENSE](LICENSE).

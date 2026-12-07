@@ -17,6 +17,7 @@ version = "0.6.1"
 edition.workspace = true
 rust-version.workspace = true
 publish = false
+license = "MIT"
 description = "Map Default in the Custom Scenario race list and Random in its tileset list"
 
 [lib]
