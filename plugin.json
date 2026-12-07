@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "w2r-custom-scenario-plus",
+  "name": "Custom Scenario+",
+  "version": "0.6.1",
+  "author": "Maxx444",
+  "description": "The Custom Scenario screen's race list gets Map Default (the race the map gives your start location) and its tileset list gets Random.",
+  "entry": "w2r_custom_scenario_plus.dll",
+  "abi": 1,
+  "game_builds": ["1.0.2.2818"],
+  "capabilities": ["game.read", "hooks.raw"],
+  "affects_simulation": false,
+  "dependencies": []
+}

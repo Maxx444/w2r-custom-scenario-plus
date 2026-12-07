@@ -1,0 +1,31 @@
+[workspace]
+resolver = "3"
+members = ["."]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.85"
+
+[workspace.dependencies]
+# Pinned to a commit of the public SDK so a build never changes under us. For local work against a
+# sibling SDK checkout, put a paths override in an untracked .cargo/config.toml.
+w2r-abi = { git = "https://github.com/hastinbe/w2r-sdk", rev = "a691d2e620dfb7a3965d5b49cc76905b8cf5968e" }
+
+[package]
+name = "w2r-custom-scenario-plus"
+version = "0.6.1"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Map Default in the Custom Scenario race list and Random in its tileset list"
+
+[lib]
+name = "w2r_custom_scenario_plus"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+w2r-abi.workspace = true
+
+[lints.clippy]
+# Detours are called by the game; the ABI header documents the contract.
+missing_safety_doc = "allow"
